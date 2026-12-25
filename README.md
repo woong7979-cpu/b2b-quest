@@ -1,6 +1,6 @@
 # B2B QUEST
 
-**바로 하기: https://b2b-quest-khaki.vercel.app**
+**바로 하기: https://b2b-quest-game.vercel.app**
 
 영업사원, 매니저, CEO가 되어 고객을 지키고 키우는 도트 그래픽 B2B 시뮬레이션 게임.
 설치 없이 `index.html` 하나로 돌아가고, 휴대폰 화면에 먼저 맞췄다.
